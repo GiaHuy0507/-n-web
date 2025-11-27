@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Comfort - Nội thất tinh tế</title>
+    <link rel="stylesheet" href="Home.css" />
+  </head>
+  <body>
+    <!-- Section to display the header -->
+    <div id="header"></div>
+
+    <!-- Script to automatically load header.html -->
+    <script>
+      fetch("Header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        })
+        .catch((error) => console.error("Error loading header:", error));
+    </script>
+
+    <!-- Hero Banner -->
+    <section class="hero-slider">
+      <div
+        class="slide active"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+        "
+      >
+        <div class="overlay">
+          <h1>Modern Comfort</h1>
+          <p>Bring warmth and style to your home</p>
+          <a href="#" class="btn">Explore</a>
+        </div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1615874959474-d609969a20ed');
+        "
+      >
+        <div class="overlay">
+          <h1>Scandinavian Style</h1>
+          <p>Natural, simple, elegant living spaces</p>
+          <a href="#" class="btn">Explore</a>
+        </div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url('https://th.bing.com/th/id/R.910c7271ea5e57f5cf3846ababd3cfa4?rik=R%2ftNgkgamMLW7w&pid=ImgRaw&r=0');
+        "
+      >
+        <div class="overlay">
+          <h1>Minimalist Living</h1>
+          <p>Design your perfect home</p>
+          <a href="#" class="btn">Explore</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: New & Featured -->
+    <section class="section">
+      <h2>New & Featured</h2>
+      <div class="gallery">
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1582582494700-9d0e6e1b1f19"
+            alt=""
+          />
+          <p>Luxury Sofa Set</p>
+        </div>
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1598300056883-4f3c3f2e8b97"
+            alt=""
+          />
+          <p>Dining Table</p>
+        </div>
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1616627563828-9f26c0f7b7b0"
+            alt=""
+          />
+          <p>Modern Desks</p>
+        </div>
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1616628182506-1b97c6eaa2d1"
+            alt=""
+          />
+          <p>Nightstands</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Living Space -->
+    <section class="full-image">
+      <img src="LivingSpace.webp" alt="" style="height: 100vh" />
+      <div class="text-overlay">
+        <h2>Living Space</h2>
+        <p>Relax and enjoy your beautiful interior</p>
+      </div>
+    </section>
+
+    <!-- Section: More to Explore -->
+    <section class="section">
+      <h2>More to Explore</h2>
+      <div class="gallery">
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1625231334160-857f010bdc48"
+            alt=""
+          />
+          <p>Minimal Desk</p>
+        </div>
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1558211583-d26f610c91a3"
+            alt=""
+          />
+          <p>Modern Coffee Table</p>
+        </div>
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1616486700912-3b53b4df5c2d"
+            alt=""
+          />
+          <p>TV Console</p>
+        </div>
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1623387641163-9e2a18d3c814"
+            alt=""
+          />
+          <p>Reading Chair</p>
+        </div>
+        <div class="item">
+          <img
+            src="https://images.unsplash.com/photo-1622495896312-9cc08a50a73c"
+            alt=""
+          />
+          <p>Bedroom Decor</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Banner -->
+    <section class="half-banner">
+      <div class="half left">
+        <img src="7.png" alt="Bed" />
+      </div>
+      <div class="half right">
+        <h2>A World of Wonder</h2>
+        <p>
+          Explore warm and stylish spaces designed for comfort and creativity.
+        </p>
+        <a href="#" class="btn">Discover More</a>
+      </div>
+    </section>
+
+    <!-- Sản phẩm nổi bật -->
+    <section class="product-section">
+      <h2>Sản phẩm nổi bật</h2>
+      <div class="product-list">
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1616627563828-9f26c0f7b7b0"
+            alt=""
+          />
+          <h3>Bộ sofa da cao cấp</h3>
+          <p class="price">28.000.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1616628182506-1b97c6eaa2d1"
+            alt=""
+          />
+          <h3>Bàn ăn gỗ óc chó tròn</h3>
+          <p class="price">9.980.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1558211583-d26f610c91a3"
+            alt=""
+          />
+          <h3>Bàn trà hiện đại</h3>
+          <p class="price">3.450.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1616486700912-3b53b4df5c2d"
+            alt=""
+          />
+          <h3>Kệ TV sang trọng</h3>
+          <p class="price">6.500.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1622495896312-9cc08a50a73c"
+            alt=""
+          />
+          <h3>Bàn ăn Scandinavian</h3>
+          <p class="price">12.000.000 VND</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sản phẩm mới -->
+    <section class="product-section">
+      <h2>Sản phẩm mới về</h2>
+      <div class="product-list">
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1598300056883-4f3c3f2e8b97"
+            alt=""
+          />
+          <h3>Bàn gỗ sồi Bắc Âu</h3>
+          <p class="price">6.900.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1578898887932-c7c894047b8f"
+            alt=""
+          />
+          <h3>Bàn trà mặt kính</h3>
+          <p class="price">4.350.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1615874959474-d609969a2ed"
+            alt=""
+          />
+          <h3>Tủ gỗ decor</h3>
+          <p class="price">5.800.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1623387641163-9e2a18d3c814"
+            alt=""
+          />
+          <h3>Bàn làm việc tối giản</h3>
+          <p class="price">3.900.000 VND</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1625231334160-857f010bdc48"
+            alt=""
+          />
+          <h3>Kệ sách đa năng</h3>
+          <p class="price">4.800.000 VND</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section to display the footer -->
+    <div id="footer"></div>
+
+    <!-- Script to automatically load footer.html -->
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        })
+        .catch((error) => console.error("Error loading footer:", error));
+    </script>
+
+    <script src="Home.js"></script>
+  </body>
+</html>
